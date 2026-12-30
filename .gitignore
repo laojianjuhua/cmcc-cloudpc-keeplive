@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# 运行后生成的敏感账号、Token、密码配置（严禁提交！）
+web_accounts.json
+web_config.json
+.cmcc_session_cache.json
+web_args.txt
+
+# 日志与运行缓存
+*.log
+*.log.*
+web_cache/
+tools/
+_cmcc_zte_bridge.js
+
+# 打包产物与临时备份
+*.zip
+*.bak
+*.bak.*
